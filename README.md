@@ -81,7 +81,8 @@ Checkout these prompts and the results 👉🏼
 
 ## How do I use it? 🛠️
 
-- **Get your API key:** Sign up on [VideoDB console](https://console.videodb.io) (free to start: $20 of credits, no credit card). 🆓
+- **Get your API key:** Sign up on [VideoDB console](https://console.videodb.io) (Free to start with $10 of credits, no
+  credit card required). 🆓
 - **Set `VIDEO_DB_API_KEY`:** Enter your key in the `env` file.
 - **Set `OPENAI_API_KEY` or `ANTHROPIC_KEY`:** Add your LLM API Key in the `env` file.
 - **Install dependencies:** Run `pip install -r requirements.txt` in your terminal.
